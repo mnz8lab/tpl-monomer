@@ -1,0 +1,8 @@
+{
+  "name": "template-monomer",
+  "version": "0.0.0",
+  "scripts": {
+    "clear": "sh ./scripts/clear.sh"
+  },
+  "packageManager": "pnpm@10.12.4"
+}
